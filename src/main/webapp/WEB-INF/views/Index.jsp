@@ -7,7 +7,8 @@
 <title>Home Page</title>
 </head>
 <body>
-	<h1>Hi Atharv!!</h1>
+<%String name= (String)request.getAttribute("name"); %>
+	<h1>Hi <%=name %>!!</h1>
 	<h1>Called from Home Controller</h1>
 </body>
 </html>
