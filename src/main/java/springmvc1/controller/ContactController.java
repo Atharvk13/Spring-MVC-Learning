@@ -31,6 +31,11 @@ public class ContactController {
 		 */
 //		model.addAttribute("name", name);
 //		System.out.println(name+" "+email+" "+password);
+		if(user.getName().isEmpty())
+		{
+			System.out.println("Return Back!!!");
+			return "redirect:/contact";
+		}
 		return "success";
 	}
 }
